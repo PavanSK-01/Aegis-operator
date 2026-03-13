@@ -4,7 +4,7 @@ This skill grants the agent direct control over the mouse and keyboard, enabling
 
 ## Dependencies
 
-- Python 3.8+
+- Python 3.12+
 - `pyautogui`: Mouse/keyboard control
 - `pytesseract` (Optional): OCR for reading text on screen
 - `opencv-python`: For template matching (finding buttons/icons)
